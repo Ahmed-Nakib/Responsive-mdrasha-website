@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+</head>
+<body class="bg-gray-50 dark:text-white">
+  <!--------------------------- Navbar ------------------------------------->
+
+<!-- Navbar -->
+<nav class="w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 bg-white/70 backdrop-blur-md shadow-md">
+  <!-- Logo -->
+  <img src="./public/images/madrasatus-sunnah-logo.svg" alt="Logo" class="w-28 cursor-pointer mr-4" />
+
+  <!-- Desktop Menu -->
+  <ul class="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 bg-white/70 shadow-sm dark:text-black">
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">হোম</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">সুযোগ সুবিধা</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">নোটিশ</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">গ্যালারি</a></li>
+  </ul>
+
+  <!-- Right Buttons -->
+  <div class="flex items-center gap-4">
+    <button onclick="toggleTheme()" class="relative w-6 h-6">
+      <img src="./public/images/moon_icon.png" alt="" class="w-6 h-6 absolute top-0 left-0" id="dark"/>
+      <img src="./public/images/sun_icon.png" alt="" class="w-6 h-6 absolute top-0 left-0 hidden" id="light"/>
+    </button>
+
+    <!-- Contact Button Desktop -->
+    <a href="#contact" class="hidden lg:flex items-center gap-3 px-6 py-2.5 border border-gray-500 rounded-full hover:bg-emerald-700 ml-4 hover:bg-[] transition text-black">
+      যোগাযোগ করুন <img src="./public/images/arrow-icon.png" alt="" class="w-3" />
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden ml-3" onclick="openMenu()">
+      <img src="./public/images/menu-black.png" alt="" class="w-6" />
+    </button>
+  </div>
+
+  <!-- Mobile Side Menu -->
+  <ul id="sideMenu" class="flex md:hidden flex-col gap-6 py-20 px-6 fixed -right-64 top-0 bottom-0 w-64 z-50 h-screen bg-rose-50 transition-all duration-500 font-ovo shadow-lg text-black">
+    <div class="absolute right-6 top-6 cursor-pointer" onclick="closeMenu()">
+      <img src="./public/images/close-black.png" alt="" class="w-5" />
+    </div>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">হোম</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">সুযোগ সুবিধা</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">নোটিশ</a></li>
+    <li><a href="#" class="font-[500] hover:text-emerald-600 transition">গ্যালারি</a></li>
+    <li><a href="#" class="px-6 py-3 bg-emerald-600 text-white rounded-2xl hover:bg-emerald-700 transition duration-300 ">যোগাযোগ করুন</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<div class="bg-[#F9F3E6] pt-28">
+  <div class="w-full max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center px-4 md:px-10 py-10 md:py-20 gap-10">
+    <!-- Left Content -->
+    <div class="w-full lg:w-7/12 text-center lg:text-left">
+      <h1 class="font-bold text-[26px] md:text-[32px] mb-3">মাদরাসাতুস সুন্নাহ</h1>
+      <h2 class="font-bold text-amber-300 text-[28px] md:text-[40px] mb-4">ইলমে দ্বীন শিক্ষার ইনস্টিটিউট</h2>
+      <p class="text-[16px] md:text-[18px] leading-relaxed">
+        সকল প্রশংসা আল্লাহ তায়ালার। অবারিত শান্তি বর্ষিত হোক প্রিয়নবী মুহাম্মাদ (সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম)-এর প্রতি।
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+        <a class="font-bold text-white px-6 py-3 text-center rounded-md bg-[#009688] hover:bg-[#F9F3E6] hover:border border-black hover:text-black duration-500 transition" href="#">কোর্স সম্পর্কে জানুন</a>
+        <a class="font-bold text-black px-6 py-3 text-center border rounded-md hover:bg-[#009688] hover:text-white duration-500" href="#">ভর্তির তথ্য জানুন</a>
+      </div>
+    </div>
+    <!-- Right Image -->
+    <div class="w-full lg:w-5/12 text-center">
+      <img class="w-full max-w-sm mx-auto" src="./public/images/hero_image.5a7f7643.svg" alt="">
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+   <!--------------------------------------- banner ---------------------------------->
+
+<div class="w-full max-w-7xl mx-auto my-32 px-4">
+  <!-- Title Section -->
+  
+  
+  <div class=" flex flex-col items-center">
+    <img src="./public/images/pic.png" alt="pic">
+    <h1 class="mt-4 mb-4 text-3xl sm:text-4xl md:text-5xl text-center">মাদরাসাতুস সুন্নাহ কী ও কেন?</h1>
+    <p class="text-center md:not-italic text-base/8 mb-10">
+      সমাজে বিদ্যমান বিভিন্ন শিক্ষাধারার মধ্যে মাদরাসা শিক্ষাধারা সুপ্রাচীন এবং কল্যাণমুখী শিক্ষার ধারক হিসেবে সুবিদিত। এই শিক্ষাধারা ইসলামী জীবন—দর্শনের আলোকে উপমহাদেশে গড়ে তুলছে পরকালমুখী মূল্যবোধসম্পন্ন আদর্শ মানুষ। কিন্তু এই শিক্ষাধারা নৈতিকতা ও মূল্যবোধের মানদন্ডে উত্তীর্ণ একদল আদর্শ মানুষ ও দক্ষ আলেম তৈরিতে সফল হলেও এর দ্বারা সময়োপযোগী ও সৃজনশীল মানুষ সেভাবে তৈরি হচ্ছে না। পক্ষান্তরে প্রচলিত সাধারণ শিক্ষাধারা আমাদের সন্তানদের পার্থিব শিক্ষায় শিক্ষিত করছে বটে, কিন্তু এই মাধ্যমে নৈতিকতা এবং প্রকৃত জীবনবোধসম্পন্ন মানুষ গড়ে উঠছে না। এজন্য আমরা মনে করছি এরকম একটি শিক্ষাপ্রতিষ্ঠান দরকার যেটি উন্নত চরিত্রসমৃদ্ধ কুরআন—সুন্নাহর গভীর জ্ঞানসম্পন্ন আলেম তৈরি করবে, যারা জাগতিক জ্ঞান—বিজ্ঞানেও প্রয়োজনীয় ধারণা রাখবে। এই লক্ষ্য বাস্তবায়নেই মাদরাসাতুস সুন্নাহর অভিযাত্রা।
+    </p>
+  </div>
+
+      
+      <!-- First Section -->
+      <div class="w-full grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 p-2 flex-none">
+        <span>
+          <img src="./public/images/image1.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+        <span>
+          <img src="./public/images/image4.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+        <span>
+          <img src="./public/images/image5.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+                <span>
+          <img src="./public/images/image4.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+        <span>
+          <img src="./public/images/image5.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+        <span>
+          <img src="./public/images/image6.webp" alt="" 
+               class="w-full grayscale hover:grayscale-0 cursor-pointer transition-transform duration-500 hover:scale-105">
+        </span>
+      </div>
+
+      </div>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Gallery Section -->
+  <div class="w-full max-w-7xl mx-auto my-32 px-4">
+    <div class="flex flex-wrap justify-center">
+      <h4 class="mt-4 mb-4 text-3xl sm:text-4xl md:text-5xl text-center">আমাদের মাদ্রাসার মনোমুগ্ধকর ছবিসমূহ</h4>
+      <p class="text-center md:not-italic mb-[60px] w-[1100px]">
+        প্রিয় শিক্ষার্থীদের পাঠদান এবং বিনোদনের কিছু মুহূর্তের ছবি।
+      </p>
+    </div>
+
+<div class="w-full border-0 sm:border-2 border-[rgb(176,192,177)] p-5 rounded-2xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0001.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0002.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0004.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0005.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0006.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0007.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0008.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0008.webp" alt="pic">
+      <img class="rounded-[7px] w-[100%] h-[300px] transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500" src="./public/images/next/0009.webp" alt="pic">
+      </div>
+    
+</div>
+
+    <!-- Button -->
+    <div class="text-center py-8">
+      <button class="px-6 py-3 bg-emerald-600 text-white rounded-2xl hover:bg-emerald-700 transition duration-300">
+        ছবিসমূহ
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!---------------------------------------------------- Cart Area ---------------------------------------------------------->
+  <div class="w-full max-w-7xl mx-auto my-20 px-4">
+    <h2 class="text-center font-bold text-[24px] md:text-[30px]">কেন আমাদেরকে দ্বীন শিখার সহযোগী করবেন?</h2>
+    <p class="text-center mt-4 text-[16px] md:text-[18px]">কুরআন ও সুন্নাহর নুসূস (মূলপাঠ) আত্মস্থ করা ছাড়া বিজ্ঞ আলেম হওয়া সম্ভব নয়। এজন্য হিফযুল কুরআনকে মাদরাসাতুস সুন্নাহর সিলেবাসের মৌলিক পাঠ হিসাবে নির্ধারণ করা হয়েছে। শিক্ষার্থীরা হিফযুল কুরআনের পাশাপাশি নিয়মিত সিলেবাস সম্পন্ন</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+      <!-- Single Item -->
+      <div>
+        <h3 class="font-extrabold text-6xl text-gray-300 mb-5">০১</h3>
+        <h4 class="text-[16px] font-semibold mb-3">হিফযুল কুরআন</h4>
+        <p class="text-[14px] leading-[24px]">যুগচ্যালেঞ্জ সম্পর্কে সচেতনতা ও ইফেক্টিভ দাওয়াহর জন্য ভাষা-দক্ষতা অত্যন্ত গুরুত্বপূর্ণ। এজন্য মাদরাসাতুস সুন্নাহ শিক্ষার্থীদেরকে ভাষা-দক্ষ বিজ্ঞ আলেম হিসেবে গড়ে তুলতে বদ্ধপরিকর। সেজন্য আরবি, ইংরেজি ও বাংলা বিষয়সমূহ স্ব স্ব ভাষায়</p>
+      </div>
+      <!-- Repeat Items -->
+      <div>
+        <h3 class="font-extrabold text-6xl text-gray-300 mb-5">০২</h3>
+        <h4 class="text-[16px] font-semibold mb-3">আরবি, ইংরেজি ও বাংলা ভাষায় দক্ষতা</h4>
+        <p class="text-[14px] leading-[24px]">যুগচ্যালেঞ্জ সম্পর্কে সচেতনতা ও ইফেক্টিভ দাওয়াহর জন্য ভাষা-দক্ষতা অত্যন্ত গুরুত্বপূর্ণ। এজন্য মাদরাসাতুস সুন্নাহ শিক্ষার্থীদেরকে ভাষা-দক্ষ বিজ্ঞ আলেম হিসেবে গড়ে তুলতে বদ্ধপরিকর। সেজন্য আরবি, ইংরেজি ও বাংলা বিষয়সমূহ স্ব স্ব ভাষায়</p>
+      </div>
+      <div>
+        <h3 class="font-extrabold text-6xl text-gray-300 mb-5">০৩</h3>
+        <h4 class="text-[16px] font-semibold mb-3">আখলাক ও মূল্যবোধ</h4>
+        <p class="text-[14px] leading-[24px]">ইসলামের মৌলিক শিক্ষাসমূহের অন্যতম হলো অর্জিত জ্ঞান অনুযায়ী আমলি জীবন গড়ে তোলা, শিষ্টাচার ও মূল্যবোধ লালন করা। দুঃখজনকভাবে এ বিষয়গুলো সমাজ থেকে দিন দিন হারিয়ে যাচ্ছে। আমাদের শিক্ষার্থীরা যাতে শুরু থেকেই আমলি ও শিষ্টাচারসম্পন্ন হতে পারে, যেন ইসলামের চিরন্তন মূল্যবোধ</p>
+      </div>
+      <div>
+        <h3 class="font-extrabold text-6xl text-gray-300 mb-5">০৪</h3>
+        <h4 class="text-[16px] font-semibold mb-3">অভিভাবক নাসীহা প্রোগ্রাম</h4>
+        <p class="text-[14px] leading-[24px]">একজন শিক্ষার্থীর শিক্ষাগত যোগ্যতা এবং চারিত্রিক মানোন্নয়ন শিক্ষক-অভিভাবকের সম্মিলিত প্রচেষ্টা ব্যতীত সম্ভব নয়। তাই মাদরাসাতুস সুন্নাহ কিছু দিন অন্তর অন্তর শিক্ষক-অভিভাবক মতবিনিময় সভা ও নাসীহা প্রোগ্রামের আয়োজন করে থাকে। এতে</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="text-center mt-10 pt-12 bg-[#F9F3E6] px-4">
+    <h2 class="text-[24px] md:text-[32px] pb-3 font-bold">আমাদের মিশন এবং ভিশন</h2>
+    <p class="text-[16px] md:text-[18px] leading-[26px] max-w-4xl mx-auto">
+      হিফযুল কুরআনসহ দীনি শিক্ষার পাশাপাশি আরবি ও ইংরেজি শেখানো এবং বিজ্ঞানসহ প্রয়োজনীয় জাগতিক ধারণা...
+    </p>  
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-6 pb-12">
+      <div>
+        <span class="text-[48px] md:text-[60px] text-cyan-800 font-bold">৫০+</span>
+        <h4 class="text-[16px]">বাংলাদেশে বিভিন্ন জেলায় মাদ্রাসা তৈরি</h4>
+      </div>  
+      <div>
+        <span class="text-[48px] md:text-[60px] text-cyan-800 font-bold">১ লক্ষ+</span>
+        <h4 class="text-[16px]">দক্ষ এবং কর্মশীল আলেম তৈরি</h4>
+      </div>  
+      <div>
+        <span class="text-[48px] md:text-[60px] text-cyan-800 font-bold">৭০+</span>
+        <h4 class="text-[16px]">দেশব্যাপী ইসলামিক লাইব্রেরি তৈরি</h4>
+      </div>  
+    </div>  
+    </div>  
+    
+
+
+     <!------------------------------------------------- services -------------------------------------------------------------->
+    
+    
+    
+    
+    
+    
+    
+<div class="bg-[#F9FBFF] py-12">
+  <!-- Section Title -->
+  <div class="text-center max-w-3xl mx-auto px-4">
+    <h1 class="text-2xl md:text-3xl font-bold mb-4">
+      আমাদের মাদ্রারাসার সুযোগ সুবিধাসমূহ
+    </h1>
+    <p class="text-gray-600 mb-8">
+      আমাদের মাদ্রাসায় শিক্ষার্থীদের জন্য নিম্নক্ত সুযোগ-সুবিধা প্রদান করা হয়ে থাকে।
+    </p>
+  </div>
+
+  <!-- Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto px-4">
+    
+    <!-- Card 1 -->
+    <div class="bg-white p-6 rounded-xl transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500">
+      <img class="w-16 h-16 mb-4" src="./public/images/i-c (1).png" alt="পরিবহন">
+      <h2 class="text-lg font-semibold mb-3">মাদরাসার নিজস্ব পরিবহন ব্যবস্থা</h2>
+      <p class="text-gray-700 leading-7 text-sm">
+        শিক্ষার্থীদের যাতায়াতের সুবিধার্থে মাদরাসাতুস সুন্নাহর রয়েছে ৪টি নিজস্ব বাস। এই বাসগুলো তিনটি রুটের (আফতাবনগর গেইট, উত্তর বাড্ডা ও নতুন বাজার) বিভিন্ন পয়েন্ট থেকে শিক্ষার্থীদেরকে আনা-নেওয়া করে থাকে। আগামী শিক্ষাবর্ষ থেকে প্রয়োজন সাপেক্ষে বাসের সংখ্যা আরো বৃদ্ধি করা হবে, ইন-শা-আল্লাহ।
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white p-6 rounded-xl transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500">
+      <img class="w-16 h-16 mb-4" src="./public/images/i-c (2).png" alt="আবাসিক">
+      <h2 class="text-lg font-semibold mb-3">আবাসিক ছাত্রাবাস</h2>
+      <p class="text-gray-700 leading-7 text-sm">
+        দেশের বিভিন্ন প্রান্ত থেকে আগত শিক্ষার্থীদের পড়ালেখার সুবিধার্থে মাদরাসাতুস সুন্নাহর রয়েছে সীমিত আকারে আবাসিক ব্যবস্থা। শিক্ষার্থীদের পড়াশোনা, নৈতিক মানোন্নয়ন, রুচিসম্মত খাবার পরিবেশন এবং মনোরম পরিবেশে রাখার জন্য সর্বাত্মক প্রচেষ্টা অব্যাহত আছে। এই সুবিধা শুধু দ্বিতীয় বা তদূর্ধ্ব শ্রেণির ছেলে শিক্ষার্থীদের জন্য প্রযোজ্য।
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white p-6 rounded-xl transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500">
+      <img class="w-16 h-16 mb-4" src="./public/images/i-c (3).png" alt="স্কলারশিপ">
+      <h2 class="text-lg font-semibold mb-3">স্কলারশিপের সুযোগ</h2>
+      <p class="text-gray-700 leading-7 text-sm">
+        গরীব ও এতিম মেধাবী শিক্ষার্থীদের জন্য রয়েছে সম্পূর্ণ স্কলারশিপের সুযোগ। অভিভাবকের আগ্রহের ভিত্তিতে মেধাবী ও যাকাতের হকদার শিক্ষার্থীর যাবতীয় ব্যয়ভার আস-সুন্নাহ ফাউন্ডেশন যাকাত তহবিল থেকে বহন করে থাকে। এই সুযোগ সর্বোচ্চ ২০ শতাংশ শিক্ষার্থীদের জন্য প্রযোজ্য।
+      </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white p-6 rounded-xl transition border border-gray-300  px-8 py-12 hover-black cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500">
+      <img class="w-16 h-16 mb-4" src="./public/images/i-c (4).png" alt="ভাইবোন সুবিধা">
+      <h2 class="text-lg font-semibold mb-3">একই পিতা-মাতার একাধিক সন্তানের জন্য সুবিধা</h2>
+      <p class="text-gray-700 leading-7 text-sm">
+        একই বাবা-মায়ের দুই সন্তান মাদরাসাতুস সুন্নাহতে ভর্তি হলে দ্বিতীয়জনের জন্য ভর্তি এবং টিউশন ফি অর্ধেক।
+      </p>
+    </div>
+  </div>
+
+  <!-- Button -->
+  <div class="text-center mt-12">
+    <a href="#" 
+       class="px-6 py-3 bg-emerald-600 text-white rounded-2xl hover:bg-emerald-700 transition duration-300">
+      সকল সুযোগ সুবিধাসমূহ দেখুন
+    </a>
+  </div>
+</div>
+
+
+
+
+
+  
+    <!------------------------------------- Opinion Form ---------------------------->
+    <div class="min-h-screen flex items-center justify-center px-4 py-10 md:py-16">
+    <div class="w-full max-w-4xl bg-white rounded-2xl shadow-md p-6 md:p-10">
+      <div class="text-center space-y-3">
+        <h2 class="text-2xl md:text-4xl font-extrabold text-gray-800">আপনার গুরুত্বপূর্ণ মতামত</h2>
+        <p class="text-sm md:text-base text-gray-500">আপনার মতামত আমাদের পরিবর্তনে সহায়ক।</p>
+      </div>  
+      <form class="mt-10 space-y-5">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input type="text" placeholder="নাম" class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-emerald-200 focus:border-emerald-500">
+          <input type="tel" placeholder="ফোন" class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-emerald-200 focus:border-emerald-500">
+          <input type="email" placeholder="ইমেইল (ঐচ্ছিক)" class="w-full rounded-xl border border-gray-300 px-4 py-3 focus:ring-emerald-200 focus:border-emerald-500">
+        </div>  
+        <textarea placeholder="আপনার বক্তব্য" class="w-full min-h-[150px] rounded-xl border border-gray-300 px-4 py-3 focus:ring-emerald-200 focus:border-emerald-500"></textarea>
+        <div class="flex justify-center">
+          <button type="submit" class="px-6 py-3 bg-emerald-600 text-white rounded-2xl hover:bg-emerald-700 transition">প্রেরণ করুন</button>
+        </div>  
+      </form>  
+    </div>  
+  </div>  
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!------------------------------ Footer Area -------------------------------->
+    <footer class="bg-[#0D1C36] text-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-1 md:grid-cols-3 gap-8 border-b">
+            <div>
+                <img class="w-36 mb-2.5" src="./public/images/madrasatus-sunnah-logo.svg" alt="">
+                <p class="text-sm md:text-base">"মাদরাসাতুস সুন্নাহ" আস-সুন্নাহ ফাউন্ডেশনের শিক্ষা কার্যক্রমের প্রথম প্রতিষ্ঠিত প্রতিষ্ঠান। এর মূল লক্ষ্য হলো ইলম (জ্ঞান), আমল (কর্ম) ও তারবিয়্যাহ (আত্মশুদ্ধি ও চরিত্র গঠন)-এর সমন্বয়ে এমন একটি যুগ সচেতন প্রজন্ম গড়ে তোলা, যারা উম্মাহর চলমান সংকট নিরসনে কার্যকর ভূমিকা পালন করবে এবং দ্বীন ও দুনিয়ার কল্যাণে অগ্রণী হয়ে কাজ করবে, ইন-শা-আল্লাহ।</p>
+                <ul class="mt-3 space-y-2 text-sm">
+                    <li><a href="mailto:info@madrasatussunnah.org">info@madrasatussunnah.org</a></li>
+                    <li><a href="tel:+8809639151525">+880 9639 151525</a></li>
+                    <li>যোগাযোগের সময়: (রবিবার - বৃহস্পতিবার, সকাল ৯টা - বিকাল ৪টা)</li>
+                </ul>
+            </div>
+
+            <div class="flex flex-col items-start md:items-center">
+                <h4 class="text-2xl mb-4">গুরুত্বপূর্ণ লিংক</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#">আমাদের সম্পর্কে</a></li>
+                    <li><a href="#">এডমিশন</a></li>
+                    <li><a href="#">ফি চার্ট</a></li>
+                    <li><a href="#">ক্যাম্পাস</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-2xl mb-4">সাবস্ক্রাইব করুন</h4>
+                <form class="flex">
+                    <input type="email" placeholder="ইমেল এড্রেস লিখুন" class="flex-1 bg-white text-black px-3 py-3 rounded-l-2xl">
+                    <button class="bg-[#2f9e9c] px-4 py-3 rounded-r-2xl hover:bg-[#0B6261] duration-500">প্রেরণ করুন</button>
+                </form>
+                <span class="text-[14px] block mt-2">সাবস্ক্রাইব করার মাধ্যমে আপনি আমাদের প্রাইভেসি পলিসির শর্ত পূরণ করবেন।</span>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-10 py-10 grid grid-cols-1 md:grid-cols-2 gap-8 border-b text-sm">
+            <div class="text-center md:text-left">
+                <h4 class="text-2xl mb-4">প্রধান শাখা</h4>
+                <p>প্লট-২, ৪, ৬; ব্লক-সি, রোড-৩/বি, সানভ্যালী আবাসন, স্বদেশ প্রপার্টিস, সাতারকুল, বাড্ডা, ঢাকা।</p>
+                <ul class="mt-2 space-y-1">
+                    <li><a href="mailto:info@madrasatussunnah.org">info@madrasatussunnah.org</a></li>
+                    <li><a href="tel:01409979981">01409-979981 (এডমিন)</a></li>
+                </ul>
+            </div>
+
+            <div class="text-center md:text-left">
+                <h4 class="text-2xl mb-4">কুমিল্লা শাখা</h4>
+                <p>ছোটশালঘর (বাস স্ট্যান্ড), দেবিদ্বার, কুমিল্লা।</p>
+                <ul class="mt-2 space-y-1">
+                    <li><a href="mailto:info@madrasatussunnah.org">info@madrasatussunnah.org</a></li>
+                    <li><a href="tel:01604758887">01604-758887 (এডমিন)</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-10 py-5 flex flex-col md:flex-row justify-between items-center text-sm gap-4">
+            <p>স্বত্ব © ২০২৫ মাদরাসাতুস সুন্নাহ - সর্ব স্বত্ব সংরক্ষিত।</p>
+            <ul class="flex gap-4">
+                <li><a href="#">পরিষেবার শর্তাবলী</a></li>
+                <li><a href="#">গোপনীয়তা নীতি</a></li>
+            </ul>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="./src/main.js"></script>
+
+</body>
+</html>
